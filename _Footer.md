@@ -1,1 +1,1 @@
-[Wiki](https://github.com/YP-Learning/LearningTypeScript.ts/wiki) of [LearningTypeScript.ts](https://github.com/YP-Learning/LearningTypeScript.ts/) is notes created while learning TS
+[This Wiki](https://github.com/YP-Learning/LearningTypeScript.ts/wiki) is [wiki](https://en.wikipedia.org/wiki/Wiki) of [LearningTypeScript.ts](https://github.com/YP-Learning/LearningTypeScript.ts/) is notes created while learning <span style="color: #3277a8">TS</span>.
